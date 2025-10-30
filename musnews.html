@@ -1,0 +1,42 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>МузНовости — MUSMAG</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b1e1f;--accent:#06b686;--text:#e6f7f2}
+body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(180deg,#17191a,#1b1e1f);color:var(--text)}
+.header{display:flex;align-items:center;gap:12px;padding:12px 18px;background:rgba(0,0,0,0.3);position:sticky;top:0;z-index:1000}
+.logo-img{width:54px;height:54px;object-fit:contain;border-radius:8px}
+.brand{font-weight:800;color:var(--accent);margin-left:8px}
+.container{max-width:1000px;margin:18px auto;padding:0 18px}
+.news{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(0,0,0,0.12));padding:14px;border-radius:10px;margin-bottom:12px;display:flex;gap:12px}
+.news img{width:140px;height:100px;object-fit:cover;border-radius:6px}
+.news h3{margin:0;color:var(--accent);font-size:1.05rem}
+.news p{margin:6px 0 0;line-height:1.45;color:#d6f0e8}
+.footer{padding:18px;text-align:center;color:#cfeee0}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="header"><img src="images/logo.png" class="logo-img"><div class="brand">MUSMAG — Мир музыки рядом</div></header>
+<main class="container">
+  <h1 style="color:var(--accent)">МузНовости</h1>
+  <div class="news">
+    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=900&q=80" alt="news1">
+    <div><h3>Новый альбом от известного инди-проекта</h3><p>Группа анонсировала выход альбома; релиз состоится в ближайшие месяцы. Следите за датами туров и релизов.</p><p><a href="https://pitchfork.com" target="_blank">Источник — Pitchfork</a></p></div>
+  </div>
+  <div class="news">
+    <img src="https://images.unsplash.com/photo-1519340333755-c7e0bd1f3c36?w=900&q=80" alt="news2">
+    <div><h3>Фестиваль музыкального искусства собирает толпы</h3><p>Крупный фестиваль в Европе показал обновлённую программу с хэдлайнерами мирового уровня.</p><p><a href="https://www.rollingstone.com" target="_blank">Подробнее — Rolling Stone</a></p></div>
+  </div>
+  <div class="news">
+    <img src="https://images.unsplash.com/photo-1523289333742-bea4c4b2d6f6?w=900&q=80" alt="news3">
+    <div><h3>Чарты обновлены: кто на вершине?</h3><p>Еженедельные обновления Billboard и локальных чартов дают представление о трендах.</p><p><a href="https://www.billboard.com" target="_blank">Читать на Billboard</a></p></div>
+  </div>
+</main>
+<footer class="footer">📞 +7 (700) 345‑67‑89 &nbsp;|&nbsp; 🏠 г. Темиртау, ул. Республики, д. 45</footer>
+</body>
+</html>
